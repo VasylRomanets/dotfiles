@@ -13,11 +13,11 @@ export DOTFILES="${${(%):-%x}:A:h:h:h:h}"
 # Tell Zsh where to find .zshrc.
 export ZDOTDIR="$XDG_CONFIG_HOME/zsh"
 
-# nano has odd shortcuts, vim has odd everything, micro is just right.
+# Quick edits in the terminal.
 export EDITOR="micro"
 export VISUAL="$EDITOR"
 
-# locale
+# Locale.
 export LANG="en_US.UTF-8"
 export LC_ALL="en_US.UTF-8"
 
