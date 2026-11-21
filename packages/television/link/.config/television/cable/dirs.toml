@@ -5,8 +5,8 @@ requirements = ["fd"]
 
 [source]
 command = [
-  { name = "Default", run = "fd -t d" },
   { name = "Hidden",  run = "fd -t d --hidden" },
+  { name = "Default", run = "fd -t d" },
 ]
 
 [preview]

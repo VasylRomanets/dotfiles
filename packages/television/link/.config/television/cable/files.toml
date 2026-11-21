@@ -5,8 +5,8 @@ requirements = ["fd", "bat"]
 
 [source]
 command = [
-  { name = "Default", run = "fd -t f" },
   { name = "Hidden",  run = "fd -t f -H" },
+  { name = "Default", run = "fd -t f" },
 ]
 
 [preview]
