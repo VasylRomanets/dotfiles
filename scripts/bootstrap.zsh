@@ -112,6 +112,18 @@ install_xcode_clt() {
   fi
 }
 
+# Puts Homebrew on PATH when it is installed but this shell doesn't know yet.
+load_homebrew() {
+  local brew_bin
+  for brew_bin in /opt/homebrew/bin/brew /usr/local/bin/brew; do
+    if [[ -x "$brew_bin" ]]; then
+      eval "$("$brew_bin" shellenv)"
+      return 0
+    fi
+  done
+  return 0
+}
+
 install_homebrew() {
   info "Step 2 - Install Homebrew"
   echo
@@ -131,13 +143,8 @@ install_homebrew() {
     echo
   fi
 
-  if [[ -x /opt/homebrew/bin/brew ]]; then
-    eval "$(/opt/homebrew/bin/brew shellenv)"
-  elif [[ -x /usr/local/bin/brew ]]; then
-    eval "$(/usr/local/bin/brew shellenv)"
-  else
-    error "Homebrew not found after installation — something went wrong."
-  fi
+  load_homebrew
+  command_exists brew || error "Homebrew not found after installation — something went wrong."
 }
 
 install_homebrew_packages() {
@@ -362,6 +369,7 @@ on_finish() {
 main() {
   on_start
   install_xcode_clt
+  load_homebrew
   install_homebrew
   install_homebrew_packages
   install_mas_apps
