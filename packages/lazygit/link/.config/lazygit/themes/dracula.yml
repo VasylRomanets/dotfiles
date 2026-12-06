@@ -1,4 +1,7 @@
 gui:
   theme:
+    activeBorderColor:
+      - '#bd93f9'
+      - bold
     selectedLineBgColor:
       - '#44475a'
