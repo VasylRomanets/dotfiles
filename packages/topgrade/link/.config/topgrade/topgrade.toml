@@ -2,10 +2,6 @@
 
 [misc]
 disable = ["atuin", "claude_code", "pip3", "system"]
-first = ["git_repos"]
 
 [brew]
 greedy_cask = true
-
-[git]
-repos = ["~/dev/projects/*"]
