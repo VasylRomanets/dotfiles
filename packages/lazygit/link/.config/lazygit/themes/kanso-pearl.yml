@@ -3,5 +3,7 @@ gui:
     activeBorderColor:
       - '#597b75'
       - bold
+    inactiveBorderColor:
+      - '#5c6066'
     selectedLineBgColor:
       - '#e2e1df'
