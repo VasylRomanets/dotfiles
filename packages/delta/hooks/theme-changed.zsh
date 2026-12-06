@@ -1,8 +1,8 @@
 #!/usr/bin/env zsh
 
 # Reacts to theme (see scripts/sync.zsh): writes delta's colors for the new
-# theme into the file the tracked git config includes — git re-reads config on
-# every invocation, so nothing else needs to happen here.
+# theme into the file delta.gitconfig includes — git re-reads config on every
+# invocation, so nothing else needs to happen here.
 #
 # delta's syntax-theme is the bat theme of that slug, <slug> or <slug>-generated.
 # The tint behind added and removed lines is the theme's diff-added or

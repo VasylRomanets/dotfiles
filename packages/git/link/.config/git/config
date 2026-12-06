@@ -2,7 +2,6 @@
   defaultBranch = main
 
 [core]
-  pager = delta
   quotepath = false
   fsmonitor = true
   untrackedCache = true
@@ -53,12 +52,6 @@
   sort = version:refname
   gpgSign = true
 
-[interactive]
-  diffFilter = delta --color-only
-
-[delta]
-  navigate = true
-
 [include]
-  path = ~/.local/state/theme/generated/delta.gitconfig
+  path = ~/.config/git/delta.gitconfig
   path = ~/.config/git/config.local

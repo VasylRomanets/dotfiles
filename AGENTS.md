@@ -64,7 +64,7 @@ For each `packages/*/`: check `[requires]` (skip package entirely if command/app
 
 **Templates.** `theme-templates/config.toml` has one section per template file (`[tmtheme]` renders `tmtheme.mustache`) with an `output` path relative to the package, where `{{slug}}` is the scheme's file name. A template is plain text with `{{section.key}}` placeholders (`{{ui.accent}}`, `{{ansi.bright-red}}`, `{{syntax.constant.numeric}}`, `{{name}}`, `{{variant}}`); `{{ui.accent|nohash}}` drops the `#`. There are no sections or loops. A placeholder with no value, or a color that isn't `#rrggbb`, stops the build with the file and line.
 
-**What a scheme can't express** is handled outside it, in templates and hooks: delta's added/removed tints are blended from `diff-added` and `diff-removed` in `packages/git/hooks/theme-changed.zsh`, file-type colors are chosen in the vivid template, and bold/italic/underline are fixed in the bat template.
+**What a scheme can't express** is handled outside it, in templates and hooks: delta's added/removed tints are blended from `diff-added` and `diff-removed` in `packages/delta/hooks/theme-changed.zsh`, file-type colors are chosen in the vivid template, and bold/italic/underline are fixed in the bat template.
 
 **Hand-written overrides.** A tool's file written by a theme's author can sit next to the generated one, and the build never touches it. Generated files are named `<slug>-generated…`; a hand-written one takes the plain `<slug>` name, and the hook uses it when it exists. `dots build-themes` deletes a generated file that a hand-written one shadows. To hand a theme back to its scheme, delete the hand-written file (or directory).
 
