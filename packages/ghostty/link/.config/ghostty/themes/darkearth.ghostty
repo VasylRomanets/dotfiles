@@ -1,0 +1,26 @@
+# Darkearth — dark variant
+# Source: https://github.com/ptdewey/darkearth-nvim/tree/main/extras/wezterm
+
+background = #24211E
+foreground = #D7C484
+cursor-color = #D7C484
+cursor-text = #212121
+selection-background = #3B3330
+selection-foreground = #D7C484
+
+palette = 0=#24211E
+palette = 1=#B3664D
+palette = 2=#5F865F
+palette = 3=#77824A
+palette = 4=#BB7844
+palette = 5=#B3854D
+palette = 6=#669977
+palette = 7=#D7C484
+palette = 8=#6E665E
+palette = 9=#B36B42
+palette = 10=#5F865F
+palette = 11=#C9A654
+palette = 12=#BB7844
+palette = 13=#80744D
+palette = 14=#669977
+palette = 15=#D7C484

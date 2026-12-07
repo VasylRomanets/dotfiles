@@ -79,3 +79,6 @@ harbor-dark harbor-light
 
 # Warm Burnout
 warm-burnout-dark warm-burnout-light
+
+# Darkearth
+darkearth lightearth

@@ -1,0 +1,26 @@
+# Lightearth — light variant
+# Source: https://github.com/ptdewey/darkearth-nvim/tree/main/extras/wezterm
+
+background = #F0EBE1
+foreground = #252F1E
+cursor-color = #252F1E
+cursor-text = #F5F0E6
+selection-background = #DCD4C6
+selection-foreground = #252F1E
+
+palette = 0=#E6E0D6
+palette = 1=#B3664D
+palette = 2=#5F865F
+palette = 3=#77824A
+palette = 4=#BB7844
+palette = 5=#B3854D
+palette = 6=#669977
+palette = 7=#F0EBE1
+palette = 8=#A09890
+palette = 9=#B36B42
+palette = 10=#5F865F
+palette = 11=#9A8030
+palette = 12=#BB7844
+palette = 13=#80744D
+palette = 14=#669977
+palette = 15=#F5F0E6
