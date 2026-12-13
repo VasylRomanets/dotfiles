@@ -18,12 +18,6 @@ customCommands:
         body: 'Push the current branch with --no-verify, skipping the pre-push hook?'
     command: git push --no-verify
 
-gui:
-  mouseEvents: false
-  spinner:
-    frames: ['⠖', '⠲', '⠴', '⠦']
-    rate: 150
-
 git:
   autoFetch: false
   diffRenderers:
@@ -36,6 +30,12 @@ git:
     - type: rawGit
       args: [--color-words]
       name: color-words
+
+gui:
+  mouseEvents: false
+  spinner:
+    frames: ['⠖', '⠲', '⠴', '⠦']
+    rate: 150
 
 notARepository: quit
 promptToReturnFromSubprocess: false
