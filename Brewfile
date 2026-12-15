@@ -120,5 +120,7 @@ cargo "pokeget" # print pokemon sprites
 # cask "iina"          # media player
 # cask "obsidian"      # Markdown-based personal knowledge base
 
+# cask "font-0xproto-nerd-font" # font focused on source code legibility
+
 # mas "Spark Desktop", id: 6445813049 # email client
 # mas "Today",         id: 6443714928 # today’s schedule in the menu bar
