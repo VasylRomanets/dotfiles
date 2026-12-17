@@ -1,7 +1,7 @@
 # https://github.com/topgrade-rs/topgrade/blob/main/config.example.toml
 
 [misc]
-disable = ["atuin", "claude_code", "pip3", "system"]
+disable = ["atuin", "claude_code", "git_repos", "pip3", "system"]
 
 [brew]
 greedy_cask = true
