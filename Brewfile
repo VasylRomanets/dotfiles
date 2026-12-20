@@ -1,8 +1,10 @@
 # --- Core ---------------------------------------------------------------------
 tap "jackielii/tap", trusted: { casks: ["skhd-zig"] }
+tap "picogeeks/tap", trusted: { formulae: ["blip-speedtest"] }
 
 brew "atuin"                # fuzzy-search shell history and sync it across machines
 brew "bat"                  # print syntax-highlighted file contents (better cat)
+brew "blip-speedtest"       # internet speed test utility (CLI & TUI)
 brew "btop"                 # resource and process monitor (better htop)
 brew "cargo-update"         # update installed cargo crates
 brew "eza"                  # list files (better ls)
