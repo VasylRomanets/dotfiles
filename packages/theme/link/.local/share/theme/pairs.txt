@@ -82,3 +82,6 @@ warm-burnout-dark warm-burnout-light
 
 # Darkearth
 darkearth lightearth
+
+# Meadow
+meadow-night meadow-day

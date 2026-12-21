@@ -1,0 +1,26 @@
+# Meadow Night
+# Source: https://bjarneo.github.io/various-themes/#meadow
+
+background = #0C170A
+foreground = #D8D6C7
+cursor-color = #D8D6C7
+cursor-text = #0C170A
+selection-background = #21402B
+selection-foreground = #F4F3EB
+
+palette = 0=#142611
+palette = 1=#C07D00
+palette = 2=#73B565
+palette = 3=#CDBE44
+palette = 4=#58A87F
+palette = 5=#879C54
+palette = 6=#74C0AE
+palette = 7=#B5B4A7
+palette = 8=#5E7459
+palette = 9=#D99B44
+palette = 10=#90CB82
+palette = 11=#DFD26A
+palette = 12=#7AC09B
+palette = 13=#A2B675
+palette = 14=#91D4C4
+palette = 15=#F4F3EB

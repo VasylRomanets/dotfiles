@@ -1,0 +1,26 @@
+# Meadow Day
+# Source: https://bjarneo.github.io/various-themes/#meadow
+
+background = #F6F7E7
+foreground = #2C2C1A
+cursor-color = #2C2C1A
+cursor-text = #F6F7E7
+selection-background = #C3DAC4
+selection-foreground = #141409
+
+palette = 0=#E7E9CF
+palette = 1=#925F02
+palette = 2=#266B13
+palette = 3=#5D5300
+palette = 4=#0E714A
+palette = 5=#5A6D1E
+palette = 6=#006355
+palette = 7=#F6F7E7
+palette = 8=#818269
+palette = 9=#7E5101
+palette = 10=#175D00
+palette = 11=#514801
+palette = 12=#02623E
+palette = 13=#4C5E03
+palette = 14=#02564A
+palette = 15=#FBFCF0
