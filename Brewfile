@@ -117,6 +117,7 @@ cargo "pokeget" # print pokemon sprites
 # brew "yq"              # YAML processor (like jq for YAML)
 
 # cask "cleanmymac"    # system cleaner and optimizer
+# cask "gitcomet"      # GUI git client
 # cask "hammerspoon"   # Lua-driven macOS automation and scripting
 # cask "handbrake-app" # video transcoder
 # cask "iina"          # media player
