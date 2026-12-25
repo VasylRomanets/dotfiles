@@ -1,4 +1,5 @@
 # --- Core ---------------------------------------------------------------------
+tap "anomalyco/tap", trusted: { formulae: ["opencode-v2"] }
 tap "jackielii/tap", trusted: { casks: ["skhd-zig"] }
 tap "picogeeks/tap", trusted: { formulae: ["blip-speedtest"] }
 
@@ -20,6 +21,7 @@ brew "leaf-markdown-viewer" # terminal Markdown previewer
 brew "mas"                  # CLI for the Mac App Store
 brew "micro"                # text editor (better nano)
 brew "mole"                 # system cleaner and optimizer (like CleanMyMac but CLI)
+brew "opencode-v2"          # open source AI coding agent
 brew "ripgrep"              # search within files (better grep)
 brew "rust"                 # Rust compiler and toolchain (includes cargo - Rust's package manager)
 brew "shellcheck"           # static analysis tool for shell scripts
@@ -36,7 +38,7 @@ brew "zsh"                  # the Z shell itself
 brew "zsh-autosuggestions"  # ghost-text suggestions from history (fish-style)
 brew "zsh-patina"           # Zsh syntax highlighter (better zsh-syntax-highlighting)
 
-cask "claude-code@latest" # AI coding assistant
+cask "claude-code@latest" # AI coding agent
 cask "discord"            # voice, video, and text chat
 cask "espanso"            # text expander
 cask "fork"               # GUI git client
