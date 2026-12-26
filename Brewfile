@@ -25,6 +25,7 @@ brew "opencode-v2"          # open source AI coding agent
 brew "ripgrep"              # search within files (better grep)
 brew "rust"                 # Rust compiler and toolchain (includes cargo - Rust's package manager)
 brew "shellcheck"           # static analysis tool for shell scripts
+brew "sping"                # real-time connectivity monitor with network diagnostics (better ping)
 brew "starship"             # cross-shell prompt manager
 brew "tealdeer"             # simplified man pages (tldr command)
 brew "television"           # fuzzy finder TUI with built-in channels (files, git, env, and more)
