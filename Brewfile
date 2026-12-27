@@ -110,6 +110,7 @@ cargo "pokeget" # print pokemon sprites
 # brew "glow"            # terminal-based markdown reader
 # brew "gpk"             # see all installed packages in one place
 # brew "grex"            # generate regex from provided examples
+# brew "hyperfine"       # CLI benchmarking tool
 # brew "jrnl"            # journal and note taker
 # brew "stow"            # symlink farm manager
 # brew "taplo"           # TOML toolkit
