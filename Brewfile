@@ -6,7 +6,7 @@ tap "picogeeks/tap", trusted: { formulae: ["blip-speedtest"] }
 brew "atuin"                # fuzzy-search shell history and sync it across machines
 brew "bat"                  # print syntax-highlighted file contents (better cat)
 brew "blip-speedtest"       # internet speed test utility (CLI & TUI)
-brew "btop"                 # resource and process monitor (better htop)
+brew "btop"                 # process and system monitor (better htop)
 brew "cargo-update"         # update installed cargo crates
 brew "eza"                  # list files (better ls)
 brew "fd"                   # find files (better find)
@@ -103,6 +103,7 @@ cargo "pokeget" # print pokemon sprites
 
 # brew "asciinema"       # record and share terminal sessions
 # brew "bloom"           # Rosé Pine themes generator
+# brew "bottom"          # process and system monitor (similar to btop)
 # brew "croc"            # encrypted peer-to-peer file transfer
 # brew "duf"             # mounted disk usage overview (better df)
 # brew "faker"           # fake data generator
@@ -112,6 +113,7 @@ cargo "pokeget" # print pokemon sprites
 # brew "grex"            # generate regex from provided examples
 # brew "hyperfine"       # CLI benchmarking tool
 # brew "jrnl"            # journal and note taker
+# brew "mactop"          # process and system monitor with Apple Silicon metrics
 # brew "stow"            # symlink farm manager
 # brew "taplo"           # TOML toolkit
 # brew "tuicr"           # code review TUI with vim keybindings
